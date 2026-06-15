@@ -1,0 +1,215 @@
+body {
+    background-color: black;
+    color: var(--title-color);
+    margin-bottom: 0;
+}
+
+:root {
+    --primary-color: #d80505;
+    --secondary-color: #feb902; 
+    --background-color: #000000; 
+    --title-color: #ffffff;  
+}
+
+main {
+    height: 100dvh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h1 {
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 100px;
+    color: var(--title-color);
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 45px;
+    margin: 0;
+    color: var(--primary-color);
+}
+
+h3 {
+    text-align: center;
+    background-color: black;
+    padding: 20px;
+    color: var(--primary-color);
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 60px;
+    margin: 0;
+    border: 0;
+}
+
+h4 {
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+    color: var(--secondary-color);
+    margin: 0;
+    padding: 2%;
+}
+
+h5 {
+    font-family: "Pacifico", cursive;
+    font-weight: 400;
+    font-style: italic;
+    font-size: 25px;
+    color: var(--primary-color);
+    margin: 0;
+    padding: 2%;
+}
+
+#login_container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+h1 {
+    color: var(--secondary-color);
+    margin-bottom: 1%;
+    margin-top: 3%;
+}
+
+#welcome {
+    color: var(--primary-color);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+#big_container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#blog_entry {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+input, textarea {
+    text-align: center;
+    font-family: "DM Mono", monospace;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 20px;
+    width: 100%;
+    border: 0;
+
+}
+
+textarea {
+    height: 200px;
+}
+
+#button_row {
+    padding: 0;
+    padding-top: 2%;
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.button {
+    width: 20%;
+    margin-bottom: 5%;
+    display: flex;
+    justify-content: center;
+}
+
+button {
+    margin: 10%;
+    padding: 20%;
+    font-family: "DM Mono", monospace;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 20px;
+    background-color: var(--secondary-color);
+    border: 0;
+}
+
+a {
+    text-decoration: none;
+}
+.emptyInput {
+    border: 2px solid red;
+  }
+
+  #enter_button {
+    color: var(--title-color);
+    background-color: var(--primary-color);
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 25px;
+    border-radius: 20px;
+    padding: 10px 20px;
+    align-self: center;
+    margin-bottom: 20px;
+}
+
+.blog_post {
+    margin-bottom: 5%;
+    border-top: var(--secondary-color) solid 2px;
+    border-bottom: var(--secondary-color) solid 2px;
+    max-width: 40%;
+    max-height: 10%;
+    overflow-y: scroll;
+}
+
+
+p {
+    font-family: "DM Mono", monospace;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 20px;
+}
+
+#closePreview {
+    max-width: 3%;
+}
+
+#preview_content {
+    display: flex;
+    justify-content: center;
+}
+
+#preview_button {
+    display: flex;
+    justify-content: center;
+}
+
+#preview_button button {
+    margin: 0;
+    padding: 5%;
+    padding-right: 15%;
+    font-family: "DM Mono", monospace;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 20px;
+    background-color: var(--secondary-color);
+    border: 0;
+}
